@@ -47,7 +47,7 @@
         <p class="form-intro">Interested in renting a booth at Audrey's Style Bar? We'd love to hear from you. Fill out the application below and we'll reach out to discuss availability, pricing, and next steps.</p>
 
         <div class="form-card">
-          <form name="booth-rental" method="POST" action="/success.html" data-netlify="true" netlify-honeypot="bot-field">
+          <form name="booth-rental" method="POST" action="/success.html" data-netlify="true" netlify-honeypot="bot-field" data-netlify-recaptcha="true">
             <p style="display:none;">
               <label>Don't fill this out: <input name="bot-field"></label>
             </p>
@@ -97,6 +97,7 @@
             <label for="br-message">Anything else you'd like us to know? <span class="optional">(optional)</span></label>
             <textarea id="br-message" name="message" placeholder="Tell us a little about yourself and your work."></textarea>
  
+            <div class="form-recaptcha" data-netlify-recaptcha="true"></div>
             <button type="submit">Submit Application</button>
           </form>
         </div>

@@ -928,3 +928,5 @@ footer a:hover { color: var(--white); }
   margin-bottom: 2rem;
   max-width: 400px;
 }
+/* Netlify reCAPTCHA */
+.form-recaptcha { margin: 0.5rem 0 1rem; max-width: 100%; overflow-x: auto; }
